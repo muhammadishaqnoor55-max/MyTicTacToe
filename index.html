@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>My Tic Tac Toe - Play & Have Fun</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="nav-logo">🎮 MyTicTacToe.com</div>
+            <ul class="nav-menu">
+                <li class="nav-item"><a href="#home" class="nav-link">Home</a></li>
+                <li class="nav-item"><a href="#howtoplay" class="nav-link">How to Play</a></li>
+                <li class="nav-item"><a href="#about" class="nav-link">About Us</a></li>
+                <li class="nav-item"><a href="#contact" class="nav-link">Contact Us</a></li>
+            </ul>
+        </div>
+    </nav>
+
+    <!-- HOME SECTION -->
+    <section id="home" class="home-section">
+        <div class="gamecontainer">
+            <div class="game-board-wrapper">
+                <canvas id="winningLineCanvas" class="winning-line-canvas"></canvas>
+                <div class="container">
+                    <div class="box bt-0 bl-0"><span class="boxtext"></span></div>
+                    <div class="box bt-0"><span class="boxtext"></span></div>
+                    <div class="box bt-0 br-0"><span class="boxtext"></span></div>
+                    <div class="box bl-0"><span class="boxtext"></span></div>
+                    <div class="box"><span class="boxtext"></span></div>
+                    <div class="box br-0"><span class="boxtext"></span></div>
+                    <div class="box bl-0 bb-0"><span class="boxtext"></span></div>
+                    <div class="box bb-0 "><span class="boxtext"></span></div>
+                    <div class="box bb-0 br-0"><span class="boxtext"></span></div>
+                </div>
+            </div>
+            <div class="gameinfo">
+                <h1>Welcome to My Tic Tac Toe</h1>
+                <div>
+                    <span id="info">Turn for X</span>
+                    <button id="reset">Reset Game</button>
+                </div>
+                <div class="videobox">
+                    <video autoplay loop muted playsinline>
+                        <source src="EXCITED.GIF.MP4" type="video/mp4">
+                        Your browser does not support the video tag.
+                    </video>
+                </div>
+            </div>
+        </div>
+        <div id="winnerAnnouncement" class="winner-announcement"></div>
+    </section>
+
+    <!-- HOW TO PLAY SECTION -->
+    <section id="howtoplay" class="howtoplay-section">
+        <div class="howtoplay-container">
+            <h2>How to Play Tic Tac Toe</h2>
+            
+            <div class="instructions-grid">
+                <div class="instruction-card">
+                    <div class="instruction-icon">🎯</div>
+                    <h3>Objective</h3>
+                    <p>Be the first player to get three of your marks (X or O) in a row, column, or diagonal on a 3x3 grid.</p>
+                </div>
+
+                <div class="instruction-card">
+                    <div class="instruction-icon">🎮</div>
+                    <h3>Game Setup</h3>
+                    <p>The game starts with Player X going first. Players alternate turns. Click on any empty square to place your mark.</p>
+                </div>
+
+                <div class="instruction-card">
+                    <div class="instruction-icon">✅</div>
+                    <h3>Winning</h3>
+                    <p>Win by getting three of your marks in a straight line (horizontal, vertical, or diagonal). The game will announce the winner immediately.</p>
+                </div>
+
+                <div class="instruction-card">
+                    <div class="instruction-icon">🤝</div>
+                    <h3>Draw Game</h3>
+                    <p>If all 9 squares are filled and neither player has won, the game is a draw. Try again with the Reset button!</p>
+                </div>
+
+                <div class="instruction-card">
+                    <div class="instruction-icon">🔄</div>
+                    <h3>Reset Button</h3>
+                    <p>Click the "Reset Game" button to start a new game at any time. All marks will be cleared and Player X goes first again.</p>
+                </div>
+
+                <div class="instruction-card">
+                    <div class="instruction-icon">🎵</div>
+                    <h3>Sound & Music</h3>
+                    <p>Enjoy background music during gameplay! The music pauses automatically when the game ends. Each move produces a sound effect.</p>
+                </div>
+            </div>
+
+            <div class="strategy-section">
+                <h3>⚡ Quick Strategy Tips</h3>
+                <ul class="strategy-list">
+                    <li>🎯 Control the center: The middle square is strategic - it's part of 4 winning combinations.</li>
+                    <li>🎯 Watch the corners: Corner squares are part of 3 winning combinations each.</li>
+                    <li>🎯 Block your opponent: If they have two in a row, block the third square to prevent them from winning.</li>
+                    <li>🎯 Create opportunities: Try to set up multiple winning possibilities so your opponent can't block both.</li>
+                    <li>🎯 Think ahead: Always look two or three moves ahead to anticipate your opponent's moves.</li>
+                </ul>
+            </div>
+
+            <div class="difficulty-section">
+                <h3>🏆 Game Modes</h3>
+                <p>Currently, this is a <strong>Two-Player Mode</strong> where you can play against a friend on the same device. Take turns and see who comes out on top!</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- ABOUT US SECTION -->
+    <section id="about" class="about-section">
+        <div class="about-container">
+            <h2>About Us</h2>
+            <p>Welcome to <strong>MyTicTacToe.com</strong>, your ultimate destination for classic gaming fun! We've created an innovative and interactive platform where players of all ages can enjoy the timeless game of Tic Tac Toe.</p>
+            
+            <div class="features">
+                <div class="feature-card">
+                    <h3>🎯 Simple & Fun</h3>
+                    <p>Easy to learn, fun to master. Challenge yourself or play with friends!</p>
+                </div>
+                <div class="feature-card">
+                    <h3>🎵 Immersive Experience</h3>
+                    <p>Enjoy background music and sound effects for an engaging gameplay experience.</p>
+                </div>
+                <div class="feature-card">
+                    <h3>⚡ Instant Feedback</h3>
+                    <p>Real-time game announcements and smooth animations for better interactivity.</p>
+                </div>
+            </div>
+
+            <p class="about-text">Our mission is to bring joy and entertainment through innovative gaming experiences. We believe that classic games like Tic Tac Toe never go out of style, and with modern web technology, we've made it more enjoyable than ever!</p>
+        </div>
+    </section>
+
+    <!-- CONTACT US SECTION -->
+    <section id="contact" class="contact-section">
+        <div class="contact-container">
+            <h2>Contact Us</h2>
+            <p>Have questions, suggestions, or just want to say hello? We'd love to hear from you!</p>
+            
+            <form class="contact-form" id="contactForm">
+                <div class="form-group">
+                    <label for="name">Name</label>
+                    <input type="text" id="name" name="name" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="subject">Subject</label>
+                    <input type="text" id="subject" name="subject" required>
+                </div>
+
+                <div class="form-group">
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" rows="5" required></textarea>
+                </div>
+
+                <button type="submit" class="submit-btn">Send Message</button>
+            </form>
+
+            <div class="contact-info">
+                <h3>Get in Touch</h3>
+                <p>📧 Email: <a href="mailto:info@mytictactoe.com">info@mytictactoe.com</a></p>
+                <p>📞 Phone: <a href="tel:+1234567890">+1 (234) 567-890</a></p>
+                <p>📍 Location: Web-Based Platform</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- FOOTER -->
+    <footer class="footer">
+        <p>&copy; 2026 MyTicTacToe.com. All rights reserved. Made with ❤️ for gaming enthusiasts.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
